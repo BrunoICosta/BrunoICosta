@@ -5,45 +5,61 @@
   <img src="./assets/header-pt-light.svg" alt="Bruno Vinicius Isaac Costa, desenvolvedor front-end" width="100%">
 </picture>
 
-<a href="https://portfolio.brunoisaac.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-7c3aed?style=for-the-badge&logoColor=white&logo=googlechrome" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/bruno-vin%C3%ADcius-isaac-costa-a90758156/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white&logo=linkedin" alt="LinkedIn"></a> <a href="mailto:contato@brunoisaac.dev"><img src="https://img.shields.io/badge/E--mail-0891b2?style=for-the-badge&logoColor=white&logo=maildotru" alt="contato@brunoisaac.dev"></a> <a href="https://portfolio.brunoisaac.dev/cv/Bruno-Costa-Curriculo.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-db2777?style=for-the-badge&logoColor=white&logo=readthedocs" alt="CV"></a>
+<a href="https://portfolio.brunoisaac.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-17181c?style=for-the-badge&logoColor=white&logo=googlechrome" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/bruno-vin%C3%ADcius-isaac-costa-a90758156/"><img src="https://img.shields.io/badge/LinkedIn-17181c?style=for-the-badge&logoColor=white&logo=linkedin" alt="LinkedIn"></a> <a href="mailto:contato@brunoisaac.dev"><img src="https://img.shields.io/badge/E--mail-17181c?style=for-the-badge&logoColor=white&logo=maildotru" alt="contato@brunoisaac.dev"></a> <a href="https://portfolio.brunoisaac.dev/cv/Bruno-Costa-Curriculo.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculo-17181c?style=for-the-badge&logoColor=white&logo=readthedocs" alt="CV"></a>
 
 <sub><b>Português</b> · <a href="#english">English</a></sub>
 
 </div>
 
-## 👋 Sobre mim
+## Sobre mim
 
 Sou desenvolvedor front-end com **mais de 6 anos de experiência**, a maior parte no setor financeiro, em projetos para **Banco do Brasil, Bradesco e Banco Safra**. Hoje sou referência técnica em diversos sistemas no Safra, conduzindo o time com code review, documentação e apoio a desenvolvedores júnior, pleno e sênior.
 
-- ⚡ Domino **Angular**, do AngularJS às versões modernas (standalone components e signals)
-- ⚛️ Uso **React** e **Next.js** nos meus projetos, sempre com **TypeScript**
-- 🚀 Já reduzi o carregamento de páginas de **10 s para 600 ms**
-- ♿ Me preocupo com arquitetura, testes automatizados e acessibilidade
-- 🌐 Todos os projetos abaixo são bilíngues (pt-BR e en), testados e com demo no ar
+- Domino **Angular**, do AngularJS às versões modernas (standalone components e signals)
+- Uso **React** e **Next.js** nos meus projetos, sempre com **TypeScript**
+- Já reduzi o carregamento de páginas de **10 s para 600 ms**
+- Me preocupo com arquitetura, testes automatizados e acessibilidade
+- Todos os projetos abaixo são bilíngues (pt-BR e en), testados e com demo no ar
 
 <table>
 <tr>
 <td align="center" width="33%"><h3>6+</h3><sub>anos de experiência</sub></td>
 <td align="center" width="33%"><h3>3</h3><sub>grandes bancos atendidos</sub></td>
-<td align="center" width="33%"><h3>10 s → 0,6 s</h3><sub>carregamento otimizado</sub></td>
+<td align="center" width="33%"><h3>10 s → 600 ms</h3><sub>carregamento otimizado</sub></td>
 </tr>
 </table>
 
-## 🧰 Stack
+## Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=angular,react,nextjs,ts,js,html,css,sass,tailwind,nodejs,jest,vitest,git,githubactions,cloudflare,vscode&perline=8" alt="Angular, React, Next.js, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind, Node.js, Jest, Vitest, Git, GitHub Actions, Cloudflare, VS Code">
 </p>
 
 <p align="center">
-  <code>RxJS</code> <code>NgRx</code> <code>Signals</code> <code>Angular Material</code> <code>Zustand</code> <code>TanStack Query</code> <code>React Hook Form</code> <code>Zod</code> <code>Socket.io</code> <code>Transloco</code> <code>i18next</code> <code>Karma</code> <code>Jasmine</code>
+  <code>Nx</code> <code>Native Federation</code> <code>RxJS</code> <code>NgRx</code> <code>Signals</code> <code>Angular Material</code> <code>Zustand</code> <code>TanStack Query</code> <code>React Hook Form</code> <code>Zod</code> <code>Socket.io</code> <code>Transloco</code> <code>i18next</code> <code>Karma</code> <code>Jasmine</code>
 </p>
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 Todos publicados em **[portfolio.brunoisaac.dev](https://portfolio.brunoisaac.dev/)**. Clique na imagem para abrir a demo.
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://portfolio.brunoisaac.dev/angular-nx-enterprise/"><img src="https://raw.githubusercontent.com/BrunoICosta/angular-nx-enterprise/main/docs/screenshot.png" alt="Nimbus Bank (monorepo Nx)" width="100%"></a>
+<h4>Nimbus Bank (monorepo Nx)</h4>
+<sub><code>Angular 22 · Nx · Vitest</code></sub><br>
+12 bibliotecas por escopo e tipo, fronteiras de módulo verificadas no lint e no CI, portas e adaptadores.<br>
+<a href="https://portfolio.brunoisaac.dev/angular-nx-enterprise/"><b>Demo</b></a> · <a href="https://github.com/BrunoICosta/angular-nx-enterprise">Código</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://portfolio.brunoisaac.dev/angular-microfrontends/"><img src="https://raw.githubusercontent.com/BrunoICosta/angular-microfrontends/main/docs/screenshot.png" alt="Plataforma de Micro-frontends" width="100%"></a>
+<h4>Plataforma de Micro-frontends</h4>
+<sub><code>Angular 22 · Native Federation</code></sub><br>
+Shell que carrega três apps Angular independentes em tempo de execução, com eventos tipados e acesso por perfil.<br>
+<a href="https://portfolio.brunoisaac.dev/angular-microfrontends/"><b>Demo</b></a> · <a href="https://github.com/BrunoICosta/angular-microfrontends">Código</a>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://portfolio.brunoisaac.dev/angular-ecommerce-admin/"><img src="https://raw.githubusercontent.com/BrunoICosta/angular-ecommerce-admin/main/docs/screenshot.png" alt="Painel Admin de E-commerce" width="100%"></a>
@@ -60,6 +76,13 @@ App Router com páginas estáticas, carrinho persistente e checkout completo, bi
 <a href="https://portfolio.brunoisaac.dev/next-ecommerce-store/"><b>Demo</b></a> · <a href="https://github.com/BrunoICosta/next-ecommerce-store">Código</a>
 </td>
 </tr>
+</table>
+
+<details>
+<summary><b>Ver os outros 9 projetos</b></summary>
+<br>
+
+<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://portfolio.brunoisaac.dev/angular-kanban-board/"><img src="https://raw.githubusercontent.com/BrunoICosta/angular-kanban-board/main/docs/screenshot.png" alt="Quadro Kanban" width="100%"></a>
@@ -76,13 +99,6 @@ Monorepo com contratos tipados, JWT, presença e modo demo que roda direto no na
 <a href="https://portfolio.brunoisaac.dev/react-realtime-chat/"><b>Demo</b></a> · <a href="https://github.com/BrunoICosta/react-realtime-chat">Código</a>
 </td>
 </tr>
-</table>
-
-<details>
-<summary><b>📂 Ver os outros 7 projetos</b></summary>
-<br>
-
-<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://portfolio.brunoisaac.dev/angular-tv-explorer/"><img src="https://raw.githubusercontent.com/BrunoICosta/angular-tv-explorer/main/docs/screenshot.png" alt="Explorador de Séries" width="100%"></a>
@@ -145,7 +161,7 @@ Páginas aninhadas, blocos reordenáveis e menu de comandos com "/".<br>
 
 </details>
 
-## 💼 Por onde passei
+## Por onde passei
 
 <details open>
 <summary><b>Analista de Sistemas · ACT Digital</b> · cliente Banco Safra · jul. 2021 até o momento</summary>
@@ -177,9 +193,9 @@ Páginas aninhadas, blocos reordenáveis e menu de comandos com "/".<br>
 
 </details>
 
-<sub>🎓 Bacharelado em Sistemas de Informação (Faculdade Projeção) · 📜 Scrum Foundation (SFPC) · Kanban Foundation (KIKF)</sub>
+<sub>Bacharelado em Sistemas de Informação (Faculdade Projeção) · Scrum Foundation (SFPC) · Kanban Foundation (KIKF)</sub>
 
-## 🐍 Atividade
+## Atividade
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BrunoICosta/BrunoICosta/output/github-snake-dark.svg">
@@ -188,7 +204,7 @@ Páginas aninhadas, blocos reordenáveis e menu de comandos com "/".<br>
 
 ---
 
-<h2 id="english">🌎 English</h2>
+<h2 id="english">English</h2>
 
 <details>
 <summary><b>Open the English version</b></summary>
@@ -201,25 +217,41 @@ Páginas aninhadas, blocos reordenáveis e menu de comandos com "/".<br>
   <img src="./assets/header-en-light.svg" alt="Bruno Vinicius Isaac Costa, front-end developer" width="100%">
 </picture>
 
-<a href="https://portfolio.brunoisaac.dev/"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logoColor=white&logo=googlechrome" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/bruno-vin%C3%ADcius-isaac-costa-a90758156/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white&logo=linkedin" alt="LinkedIn"></a> <a href="mailto:hello@brunoisaac.dev"><img src="https://img.shields.io/badge/Email-0891b2?style=for-the-badge&logoColor=white&logo=maildotru" alt="hello@brunoisaac.dev"></a> <a href="https://portfolio.brunoisaac.dev/cv/Bruno-Costa-Resume.pdf"><img src="https://img.shields.io/badge/Resume-db2777?style=for-the-badge&logoColor=white&logo=readthedocs" alt="CV"></a>
+<a href="https://portfolio.brunoisaac.dev/"><img src="https://img.shields.io/badge/Portfolio-17181c?style=for-the-badge&logoColor=white&logo=googlechrome" alt="Portfolio"></a> <a href="https://www.linkedin.com/in/bruno-vin%C3%ADcius-isaac-costa-a90758156/"><img src="https://img.shields.io/badge/LinkedIn-17181c?style=for-the-badge&logoColor=white&logo=linkedin" alt="LinkedIn"></a> <a href="mailto:hello@brunoisaac.dev"><img src="https://img.shields.io/badge/Email-17181c?style=for-the-badge&logoColor=white&logo=maildotru" alt="hello@brunoisaac.dev"></a> <a href="https://portfolio.brunoisaac.dev/cv/Bruno-Costa-Resume.pdf"><img src="https://img.shields.io/badge/Resume-17181c?style=for-the-badge&logoColor=white&logo=readthedocs" alt="CV"></a>
 
 </div>
 
-### 👋 About me
+### About me
 
 Front-end developer with **6+ years of experience**, mostly in the financial sector, on projects for **Banco do Brasil, Bradesco and Banco Safra**. Today I am the technical reference for several systems at Safra, leading the team through code review, documentation and mentoring.
 
-- ⚡ Deep **Angular** expertise, from AngularJS to modern versions (standalone components and signals)
-- ⚛️ I use **React** and **Next.js** in my own projects, always with **TypeScript**
-- 🚀 Cut page load time from **10 s to 600 ms**
-- ♿ I care about architecture, automated tests and accessibility
-- 🌐 Every project below is bilingual (pt-BR and en), tested and live
+- Deep **Angular** expertise, from AngularJS to modern versions (standalone components and signals)
+- I use **React** and **Next.js** in my own projects, always with **TypeScript**
+- Cut page load time from **10 s to 600 ms**
+- I care about architecture, automated tests and accessibility
+- Every project below is bilingual (pt-BR and en), tested and live
 
-### 🚀 Featured projects
+### Featured projects
 
 All live at **[portfolio.brunoisaac.dev](https://portfolio.brunoisaac.dev/)**.
 
 <table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://portfolio.brunoisaac.dev/angular-nx-enterprise/"><img src="https://raw.githubusercontent.com/BrunoICosta/angular-nx-enterprise/main/docs/screenshot.png" alt="Nimbus Bank (Nx monorepo)" width="100%"></a>
+<h4>Nimbus Bank (Nx monorepo)</h4>
+<sub><code>Angular 22 · Nx · Vitest</code></sub><br>
+12 libraries by scope and type, module boundaries checked by lint and CI, ports and adapters.<br>
+<a href="https://portfolio.brunoisaac.dev/angular-nx-enterprise/"><b>Demo</b></a> · <a href="https://github.com/BrunoICosta/angular-nx-enterprise">Code</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://portfolio.brunoisaac.dev/angular-microfrontends/"><img src="https://raw.githubusercontent.com/BrunoICosta/angular-microfrontends/main/docs/screenshot.png" alt="Micro-frontends Platform" width="100%"></a>
+<h4>Micro-frontends Platform</h4>
+<sub><code>Angular 22 · Native Federation</code></sub><br>
+A shell that loads three independent Angular apps at runtime, with typed events and role-based access.<br>
+<a href="https://portfolio.brunoisaac.dev/angular-microfrontends/"><b>Demo</b></a> · <a href="https://github.com/BrunoICosta/angular-microfrontends">Code</a>
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://portfolio.brunoisaac.dev/angular-ecommerce-admin/"><img src="https://raw.githubusercontent.com/BrunoICosta/angular-ecommerce-admin/main/docs/screenshot.png" alt="E-commerce Admin" width="100%"></a>
@@ -236,6 +268,13 @@ App Router with static pages, persistent cart and full checkout, bilingual with 
 <a href="https://portfolio.brunoisaac.dev/next-ecommerce-store/"><b>Demo</b></a> · <a href="https://github.com/BrunoICosta/next-ecommerce-store">Code</a>
 </td>
 </tr>
+</table>
+
+<details>
+<summary><b>See the other 9 projects</b></summary>
+<br>
+
+<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://portfolio.brunoisaac.dev/angular-kanban-board/"><img src="https://raw.githubusercontent.com/BrunoICosta/angular-kanban-board/main/docs/screenshot.png" alt="Kanban Board" width="100%"></a>
@@ -252,13 +291,6 @@ Monorepo with typed contracts, JWT, presence and a demo mode that runs in the br
 <a href="https://portfolio.brunoisaac.dev/react-realtime-chat/"><b>Demo</b></a> · <a href="https://github.com/BrunoICosta/react-realtime-chat">Code</a>
 </td>
 </tr>
-</table>
-
-<details>
-<summary><b>📂 See the other 7 projects</b></summary>
-<br>
-
-<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://portfolio.brunoisaac.dev/angular-tv-explorer/"><img src="https://raw.githubusercontent.com/BrunoICosta/angular-tv-explorer/main/docs/screenshot.png" alt="TV Explorer" width="100%"></a>
@@ -321,7 +353,7 @@ Nested pages, reorderable blocks and a "/" command menu.<br>
 
 </details>
 
-### 💼 Experience
+### Experience
 
 - **Systems Analyst · ACT Digital** (client Banco Safra) · Jul 2021 to present: technical reference, Angular, Jest, Karma, code review
 - **Systems Analyst · Everis / NTT DATA** (client Bradesco) · Apr 2021 to Jul 2021: Open Finance module with Angular
@@ -333,5 +365,5 @@ Nested pages, reorderable blocks and a "/" command menu.<br>
 <br>
 
 <div align="center">
-<sub>Feito com ☕ em Brasília · <a href="https://portfolio.brunoisaac.dev/">portfolio.brunoisaac.dev</a> · <a href="https://www.linkedin.com/in/bruno-vin%C3%ADcius-isaac-costa-a90758156/">LinkedIn</a></sub>
+<sub>Feito em Brasília · <a href="https://portfolio.brunoisaac.dev/">portfolio.brunoisaac.dev</a> · <a href="https://www.linkedin.com/in/bruno-vin%C3%ADcius-isaac-costa-a90758156/">LinkedIn</a></sub>
 </div>

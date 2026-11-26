@@ -8,6 +8,12 @@ RAW = 'https://raw.githubusercontent.com/BrunoICosta'
 
 # repo, name pt, name en, stack, description pt, description en
 PROJECTS = [
+    ('angular-nx-enterprise', 'Nimbus Bank (monorepo Nx)', 'Nimbus Bank (Nx monorepo)', 'Angular 22 · Nx · Vitest',
+     '12 bibliotecas por escopo e tipo, fronteiras de módulo verificadas no lint e no CI, portas e adaptadores.',
+     '12 libraries by scope and type, module boundaries checked by lint and CI, ports and adapters.'),
+    ('angular-microfrontends', 'Plataforma de Micro-frontends', 'Micro-frontends Platform', 'Angular 22 · Native Federation',
+     'Shell que carrega três apps Angular independentes em tempo de execução, com eventos tipados e acesso por perfil.',
+     'A shell that loads three independent Angular apps at runtime, with typed events and role-based access.'),
     ('angular-ecommerce-admin', 'Painel Admin de E-commerce', 'E-commerce Admin', 'Angular 20 · Material · Signals',
      'Tabelas com paginação, ordenação e filtros, interceptors HTTP e guards por perfil.',
      'Material tables with pagination, sorting and filters, HTTP interceptors and role-based guards.'),
@@ -78,10 +84,10 @@ def badges(lang):
     shield = 'https://img.shields.io/badge'
     style = 'style=for-the-badge&logoColor=white'
     return ' '.join([
-        f'<a href="{SITE}/"><img src="{shield}/{"Portf%C3%B3lio" if pt else "Portfolio"}-7c3aed?{style}&logo=googlechrome" alt="Portfolio"></a>',
-        f'<a href="{LINKEDIN}"><img src="{shield}/LinkedIn-0A66C2?{style}&logo=linkedin" alt="LinkedIn"></a>',
-        f'<a href="mailto:{mail}"><img src="{shield}/{"E--mail" if pt else "Email"}-0891b2?{style}&logo=maildotru" alt="{mail}"></a>',
-        f'<a href="{cv}"><img src="{shield}/{"Curr%C3%ADculo" if pt else "Resume"}-db2777?{style}&logo=readthedocs" alt="CV"></a>',
+        f'<a href="{SITE}/"><img src="{shield}/{"Portf%C3%B3lio" if pt else "Portfolio"}-17181c?{style}&logo=googlechrome" alt="Portfolio"></a>',
+        f'<a href="{LINKEDIN}"><img src="{shield}/LinkedIn-17181c?{style}&logo=linkedin" alt="LinkedIn"></a>',
+        f'<a href="mailto:{mail}"><img src="{shield}/{"E--mail" if pt else "Email"}-17181c?{style}&logo=maildotru" alt="{mail}"></a>',
+        f'<a href="{cv}"><img src="{shield}/{"Curr%C3%ADculo" if pt else "Resume"}-17181c?{style}&logo=readthedocs" alt="CV"></a>',
     ])
 
 
@@ -115,49 +121,49 @@ README = f'''<div align="center">
 
 </div>
 
-## 👋 Sobre mim
+## Sobre mim
 
 Sou desenvolvedor front-end com **mais de 6 anos de experiência**, a maior parte no setor financeiro, em projetos para **Banco do Brasil, Bradesco e Banco Safra**. Hoje sou referência técnica em diversos sistemas no Safra, conduzindo o time com code review, documentação e apoio a desenvolvedores júnior, pleno e sênior.
 
-- ⚡ Domino **Angular**, do AngularJS às versões modernas (standalone components e signals)
-- ⚛️ Uso **React** e **Next.js** nos meus projetos, sempre com **TypeScript**
-- 🚀 Já reduzi o carregamento de páginas de **10 s para 600 ms**
-- ♿ Me preocupo com arquitetura, testes automatizados e acessibilidade
-- 🌐 Todos os projetos abaixo são bilíngues (pt-BR e en), testados e com demo no ar
+- Domino **Angular**, do AngularJS às versões modernas (standalone components e signals)
+- Uso **React** e **Next.js** nos meus projetos, sempre com **TypeScript**
+- Já reduzi o carregamento de páginas de **10 s para 600 ms**
+- Me preocupo com arquitetura, testes automatizados e acessibilidade
+- Todos os projetos abaixo são bilíngues (pt-BR e en), testados e com demo no ar
 
 <table>
 <tr>
 <td align="center" width="33%"><h3>6+</h3><sub>anos de experiência</sub></td>
 <td align="center" width="33%"><h3>3</h3><sub>grandes bancos atendidos</sub></td>
-<td align="center" width="33%"><h3>10 s → 0,6 s</h3><sub>carregamento otimizado</sub></td>
+<td align="center" width="33%"><h3>10 s → 600 ms</h3><sub>carregamento otimizado</sub></td>
 </tr>
 </table>
 
-## 🧰 Stack
+## Stack
 
 <p align="center">
   <img src="{ICONS}" alt="Angular, React, Next.js, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind, Node.js, Jest, Vitest, Git, GitHub Actions, Cloudflare, VS Code">
 </p>
 
 <p align="center">
-  <code>RxJS</code> <code>NgRx</code> <code>Signals</code> <code>Angular Material</code> <code>Zustand</code> <code>TanStack Query</code> <code>React Hook Form</code> <code>Zod</code> <code>Socket.io</code> <code>Transloco</code> <code>i18next</code> <code>Karma</code> <code>Jasmine</code>
+  <code>Nx</code> <code>Native Federation</code> <code>RxJS</code> <code>NgRx</code> <code>Signals</code> <code>Angular Material</code> <code>Zustand</code> <code>TanStack Query</code> <code>React Hook Form</code> <code>Zod</code> <code>Socket.io</code> <code>Transloco</code> <code>i18next</code> <code>Karma</code> <code>Jasmine</code>
 </p>
 
-## 🚀 Projetos em destaque
+## Projetos em destaque
 
 Todos publicados em **[portfolio.brunoisaac.dev]({SITE}/)**. Clique na imagem para abrir a demo.
 
 {table(PROJECTS[:4], "pt")}
 
 <details>
-<summary><b>📂 Ver os outros 7 projetos</b></summary>
+<summary><b>Ver os outros {len(PROJECTS) - 4} projetos</b></summary>
 <br>
 
 {table(PROJECTS[4:], "pt")}
 
 </details>
 
-## 💼 Por onde passei
+## Por onde passei
 
 <details open>
 <summary><b>Analista de Sistemas · ACT Digital</b> · cliente Banco Safra · jul. 2021 até o momento</summary>
@@ -189,15 +195,15 @@ Todos publicados em **[portfolio.brunoisaac.dev]({SITE}/)**. Clique na imagem pa
 
 </details>
 
-<sub>🎓 Bacharelado em Sistemas de Informação (Faculdade Projeção) · 📜 Scrum Foundation (SFPC) · Kanban Foundation (KIKF)</sub>
+<sub>Bacharelado em Sistemas de Informação (Faculdade Projeção) · Scrum Foundation (SFPC) · Kanban Foundation (KIKF)</sub>
 
-## 🐍 Atividade
+## Atividade
 
 {snake("Cobrinha comendo as contribuições do GitHub")}
 
 ---
 
-<h2 id="english">🌎 English</h2>
+<h2 id="english">English</h2>
 
 <details>
 <summary><b>Open the English version</b></summary>
@@ -211,31 +217,31 @@ Todos publicados em **[portfolio.brunoisaac.dev]({SITE}/)**. Clique na imagem pa
 
 </div>
 
-### 👋 About me
+### About me
 
 Front-end developer with **6+ years of experience**, mostly in the financial sector, on projects for **Banco do Brasil, Bradesco and Banco Safra**. Today I am the technical reference for several systems at Safra, leading the team through code review, documentation and mentoring.
 
-- ⚡ Deep **Angular** expertise, from AngularJS to modern versions (standalone components and signals)
-- ⚛️ I use **React** and **Next.js** in my own projects, always with **TypeScript**
-- 🚀 Cut page load time from **10 s to 600 ms**
-- ♿ I care about architecture, automated tests and accessibility
-- 🌐 Every project below is bilingual (pt-BR and en), tested and live
+- Deep **Angular** expertise, from AngularJS to modern versions (standalone components and signals)
+- I use **React** and **Next.js** in my own projects, always with **TypeScript**
+- Cut page load time from **10 s to 600 ms**
+- I care about architecture, automated tests and accessibility
+- Every project below is bilingual (pt-BR and en), tested and live
 
-### 🚀 Featured projects
+### Featured projects
 
 All live at **[portfolio.brunoisaac.dev]({SITE}/)**.
 
 {table(PROJECTS[:4], "en")}
 
 <details>
-<summary><b>📂 See the other 7 projects</b></summary>
+<summary><b>See the other {len(PROJECTS) - 4} projects</b></summary>
 <br>
 
 {table(PROJECTS[4:], "en")}
 
 </details>
 
-### 💼 Experience
+### Experience
 
 - **Systems Analyst · ACT Digital** (client Banco Safra) · Jul 2021 to present: technical reference, Angular, Jest, Karma, code review
 - **Systems Analyst · Everis / NTT DATA** (client Bradesco) · Apr 2021 to Jul 2021: Open Finance module with Angular
@@ -247,7 +253,7 @@ All live at **[portfolio.brunoisaac.dev]({SITE}/)**.
 <br>
 
 <div align="center">
-<sub>Feito com ☕ em Brasília · <a href="{SITE}/">portfolio.brunoisaac.dev</a> · <a href="{LINKEDIN}">LinkedIn</a></sub>
+<sub>Feito em Brasília · <a href="{SITE}/">portfolio.brunoisaac.dev</a> · <a href="{LINKEDIN}">LinkedIn</a></sub>
 </div>
 '''
 
